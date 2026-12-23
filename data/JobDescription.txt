@@ -1,0 +1,37 @@
+Job Title: Software Developer
+Company: ABC Technologies
+Location: Bengaluru, India
+Job Type: Full-Time
+Experience: 0–2 Years
+
+Job Summary
+We are looking for a motivated Software Developer to join our team. The candidate will be responsible for developing, testing, and maintaining software applications.
+
+Roles and Responsibilities
+Develop and maintain software applications.
+
+Write clean, efficient, and reusable code.
+
+Identify and fix software bugs.
+
+Work with team members to develop new features.
+
+Test applications to ensure quality and performance.
+
+Maintain technical documentation.
+
+Required Skills
+Knowledge of Java, Python, or JavaScript.
+Basic understanding of HTML, CSS, and SQL.
+
+Knowledge of database management.
+
+Good problem-solving skills.
+
+Strong communication and teamwork skills.
+
+Educational Qualification
+- Bachelor's degree in Computer Science, IT, or a related field.
+
+Salary
+₹3 LPA – ₹5 LPA (based on skills and experience).

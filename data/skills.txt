@@ -1,0 +1,17 @@
+python
+java
+sql
+power bi
+aws
+azure
+excel
+tableau
+pandas
+numpy
+machine learning
+langchain
+node js
+react js
+javascript
+HTML
+CSS
